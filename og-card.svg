@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="og-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141210"/>
+      <stop offset="100%" stop-color="#0C0B09"/>
+    </linearGradient>
+    <linearGradient id="og-bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E06D3B"/>
+      <stop offset="50%" stop-color="#F09A6C"/>
+      <stop offset="100%" stop-color="#2A9D8F"/>
+    </linearGradient>
+    <pattern id="og-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#28241F" stroke-width="1" opacity="0.55"/>
+    </pattern>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+  <rect width="1200" height="630" fill="url(#og-bg)"/>
+  <rect width="1200" height="630" fill="url(#og-grid)"/>
+  <rect width="1200" height="8" fill="url(#og-bar)"/>
+
+  <g transform="translate(930, 315)">
+    <circle r="190" fill="none" stroke="#2E2923" stroke-width="1.5" stroke-dasharray="6 8"/>
+    <circle r="136" fill="none" stroke="#3B342C" stroke-width="1.5"/>
+    <circle r="84" fill="none" stroke="#4D4439" stroke-width="1.2" stroke-dasharray="3 6"/>
+    <circle r="44" fill="#1C1915" stroke="#E06D3B" stroke-width="2.5"/>
+    <line x1="-112" y1="-84" x2="0" y2="0" stroke="#E06D3B" stroke-width="1.5"/>
+    <line x1="112" y1="-80" x2="0" y2="0" stroke="#2A9D8F" stroke-width="1.5"/>
+    <line x1="120" y1="68" x2="0" y2="0" stroke="#E06D3B" stroke-width="1.5" opacity="0.7"/>
+    <line x1="-100" y1="96" x2="0" y2="0" stroke="#2A9D8F" stroke-width="1.5" opacity="0.7"/>
+    <circle cx="-112" cy="-84" r="10" fill="#181613" stroke="#E06D3B" stroke-width="2.5"/>
+    <circle cx="112" cy="-80" r="9" fill="#181613" stroke="#2A9D8F" stroke-width="2.5"/>
+    <circle cx="120" cy="68" r="8" fill="#181613" stroke="#F09A6C" stroke-width="2.5"/>
+    <circle cx="-100" cy="96" r="9" fill="#181613" stroke="#2A9D8F" stroke-width="2.5"/>
+    <text x="0" y="8" text-anchor="middle" fill="#F5F1E8" font-size="24" font-weight="700" class="mono">GR</text>
+  </g>
+
+  <text x="84" y="130" fill="#E06D3B" font-size="18" font-weight="700" letter-spacing="3" class="mono">PORTFOLIO // @GAURAVRAJPUROHIT110-STAR</text>
+  <text x="84" y="255" fill="#F5F1E8" font-size="88" font-weight="800" letter-spacing="-2" class="sans">Gaurav</text>
+  <text x="84" y="346" fill="#F5F1E8" font-size="88" font-weight="800" letter-spacing="-2" class="sans">Rajpurohit<tspan fill="#E06D3B">.</tspan></text>
+  <text x="86" y="420" fill="#C9C0B3" font-size="26" class="sans">BTech Cyber Security · PCE Jaipur</text>
+  <text x="86" y="460" fill="#9A9082" font-size="22" class="sans">Rust · Go · C++ · Kotlin · Local-First MCP &amp; Systems</text>
+
+  <text x="86" y="556" fill="#2A9D8F" font-size="20" font-weight="600" letter-spacing="1" class="mono">gauravrajpurohit110-star.github.io</text>
+</svg>
